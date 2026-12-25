@@ -9,7 +9,7 @@ Küplerle inşa edilen, bölüm bölüm ilerleyen Türkçe görev ve macera oyun
 3. Yeni sürümler oyun açılınca kendiliğinden iner.
 
 
-**Android telefon:** [Ayel.apk](https://github.com/hekkimoglu/ayel-indir/releases/download/v1.9.0/Ayel.apk) (Android 8 ve üstü, yaklaşık 30 MB)
+**Android telefon:** [Ayel.apk](https://github.com/hekkimoglu/ayel-indir/releases/download/v1.10.0/Ayel.apk) (Android 8 ve üstü, yaklaşık 30 MB)
 
 1. Dosyayı telefonda aç. Telefon izin isterse, dosyayı açtığın uygulama için "bilinmeyen uygulama yükleme" iznini ver.
 2. Play Protect sorarsa "Yine de yükle" de. Oyun mağazada olmadığı için sorar.
