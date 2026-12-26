@@ -1,7 +1,7 @@
 {
-    "surum":  "1.11.0",
+    "surum":  "1.11.1",
     "boyut":  30131511,
-    "sha256":  "91bb5c8aa8c85777c8438c3f6abd34934cb45247e5c5e521a950a1e58f1074c4",
-    "notlar":  "Telefonda yüksek grafik daha akıcı, çevrim içinde ses için düzeltme yapıldı. Düğmeler parmağa göre büyüdü. Göreve git çukurdan ve sudan çıkabiliyor. Yuvandan geldiğin bölüme dönersin, üretim listesi yer değiştirmez.",
-    "imza":  "/eQZtvdE9MVX+dqNbZM9Paasc5pHnmXPKwodF3eKNCeF1FFcHMWaTbW6Mtp8YlCzn15aYnzwwqREqLCCbVCkLw=="
+    "sha256":  "10cbf91b6c43c5651961aef00b1b11466a3cf1768bb8b3cf646c400e0edec665",
+    "notlar":  "İçine düşünce çıkılamayan yerler düzeldi. Görevde doğru küp kendiliğinden seçilir. Konuşma penceresi ve küçük harita daha düzenli.",
+    "imza":  "miicApVL8R+KBwycHyzMuRcSqg3oRnFYToOletwE4HXgbCrkTbDHpsGkGz3ZSJ1PzDeRltI6c77DOok++Kb9hw=="
 }
