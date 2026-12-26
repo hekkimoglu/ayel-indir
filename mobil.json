@@ -1,7 +1,7 @@
 {
-    "surum":  "1.13.0",
+    "surum":  "1.14.0",
     "boyut":  33473613,
-    "sha256":  "426af35127f99edb2dbf9d741d6fcdc27a52f07c41a7706b0a5c9d60ebc5b663",
-    "notlar":  "Kara tren yolculuğu: vagona binip haritayı camdan izle, bulutların üstünden geçerek yeni bölüme var. İstersen yolu geçebilirsin.",
-    "imza":  "Z20CZvRGbZsdb3OksdVIpisEw7YivDTD0RQZnAbtb6+1dboSEG87CCzT20oacFdXxtDC5IEgnlBzmZoZTtiS4g=="
+    "sha256":  "f0c198ab843f55c94e338d2bec365db29fa572fe0c15087f18e76cd2056bc1ae",
+    "notlar":  "Çevrim içinde artık görevlerle ulaştığın haritalara girersin; kilitli haritada ne yapman gerektiği yazar. Yeni bölüm: Göğün Aynası.",
+    "imza":  "v0KgCnvrPYbmaMg7gl7d+EPVjKXRDpQ/i3mDPfDFJY+hBerrJoLJH0EK/KoqlRPvigZa5SFUEsCMLLRWoOPI0g=="
 }
