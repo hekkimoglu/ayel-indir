@@ -1,7 +1,7 @@
 {
-    "surum":  "1.14.0",
-    "boyut":  33473613,
-    "sha256":  "f0c198ab843f55c94e338d2bec365db29fa572fe0c15087f18e76cd2056bc1ae",
-    "notlar":  "Çevrim içinde artık görevlerle ulaştığın haritalara girersin; kilitli haritada ne yapman gerektiği yazar. Yeni bölüm: Göğün Aynası.",
-    "imza":  "v0KgCnvrPYbmaMg7gl7d+EPVjKXRDpQ/i3mDPfDFJY+hBerrJoLJH0EK/KoqlRPvigZa5SFUEsCMLLRWoOPI0g=="
+    "surum":  "1.15.0",
+    "boyut":  33912093,
+    "sha256":  "7ca8b1acc53ac9019f53070554260c9e84999069ba7055175f91ecf33468a325",
+    "notlar":  "Yeni: Minikler bölümü, en küçükler için hayvanlar, şekiller ve sayılar. Ebeveyn ayarları: şifre, bölüm izni, günlük süre. Orhun ve Tonyukuk yazıtları gerçek sözleriyle.",
+    "imza":  "3cQsZdRYYR16N71a873OYn9ATe1D6tH3RRjGfr/4xAt2X2Em1Xz7iIC7pFH6DIJFKEq2E8TtLmW8bNWLZk5kQA=="
 }
